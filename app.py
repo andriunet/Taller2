@@ -109,6 +109,13 @@ def description_card():
                 id="intro",
                 children="Esta herramienta contiene información sobre la demanda energética total en Austria cada hora según lo públicado en ENTSO-E Data Portal. Adicionalmente, permite realizar pronósticos hasta 5 dias en el futuro."
             ),
+            html.Div(
+                id="rango-datos",
+                children="Datos disponibles entre {} y {}.".format(
+                    min(data.index).strftime("%d/%m/%Y"),
+                    max(data.index).strftime("%d/%m/%Y"),
+                )
+            ),
         ],
     )
 
